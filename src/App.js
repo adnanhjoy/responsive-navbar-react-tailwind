@@ -1,4 +1,5 @@
 import './App.css';
+import Assignment from './components/Assignment/Assignment';
 import NavBar from './components/NavBar/NavBar';
 import Pricing from './components/Pricing/Pricing';
 
@@ -7,6 +8,7 @@ function App() {
     <div className="App">
       <NavBar></NavBar>
       <Pricing></Pricing>
+      <Assignment></Assignment>
     </div>
   );
 }
